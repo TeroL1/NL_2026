@@ -1,0 +1,7 @@
+name	a	b
+same	1 2 3	2 4 6
+orthogonal	1 0	0 1
+opposite	1 -2	-1 2
+zero	0 0	1 2
+diagonal	1 0	1 1
+huge	1e300 0	1e300 1e300
