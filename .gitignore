@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+nimcache/
+__pycache__/
+*.pyc
+*.o
+*.hi
+*.cmi
+*.cmo
+*.cmx
