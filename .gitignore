@@ -8,3 +8,7 @@ __pycache__/
 *.cmi
 *.cmo
 *.cmx
+.scala-build/
+.bsp/
+*.class
+*.jar
