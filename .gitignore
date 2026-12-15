@@ -12,3 +12,7 @@ __pycache__/
 .bsp/
 *.class
 *.jar
+*.ali
+b~*
+.zig-cache/
+zig-out/
